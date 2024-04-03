@@ -1,1 +1,0 @@
-Since we are going with postgres database, we need to identify proper schema design to support various aspects of the application like authorization, content sharing, document data, document history etc... This would be an epic of spikes to come with high and low level design for database schema.
