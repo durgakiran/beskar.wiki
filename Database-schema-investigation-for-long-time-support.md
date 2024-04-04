@@ -9,3 +9,4 @@ Since we are going with postgres database, we need to identify proper schema des
 - To be able to invite people to spaces.
 - To be able to publish a document as a blog.
 
+## Database current state
