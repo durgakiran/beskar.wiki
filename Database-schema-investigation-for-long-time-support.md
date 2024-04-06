@@ -10,3 +10,4 @@ Since we are going with postgres database, we need to identify proper schema des
 - To be able to publish a document as a blog.
 
 ## Database current state
+![beskar-erd](https://github.com/durgakiran/beskar/assets/17452039/6e74acab-e781-4eaf-9473-ee78356e28d4)
