@@ -11,3 +11,9 @@ Since we are going with postgres database, we need to identify proper schema des
 
 ## Database current state
 ![beskar-erd](https://github.com/durgakiran/beskar/assets/17452039/6e74acab-e781-4eaf-9473-ee78356e28d4)
+
+## Postgres searching capabilities
+https://www.crunchydata.com/blog/postgres-full-text-search-a-search-engine-in-a-database
+https://dba.stackexchange.com/questions/179598/how-can-i-use-a-full-text-search-on-a-jsonb-column-with-postgres
+
+## postgres json vs jsonb
