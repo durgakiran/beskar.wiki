@@ -19,6 +19,6 @@ https://dba.stackexchange.com/questions/179598/how-can-i-use-a-full-text-search-
 ## postgres json vs jsonb
 https://www.dbvis.com/thetable/json-vs-jsonb-in-postgresql-a-complete-comparison/
 
-
+Eventhough, Jsonb is slow in insertion, it seems it is better data structure can accommodate bigger data structures.
 
 
