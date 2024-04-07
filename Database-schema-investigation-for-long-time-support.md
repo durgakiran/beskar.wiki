@@ -17,3 +17,8 @@ https://www.crunchydata.com/blog/postgres-full-text-search-a-search-engine-in-a-
 https://dba.stackexchange.com/questions/179598/how-can-i-use-a-full-text-search-on-a-jsonb-column-with-postgres
 
 ## postgres json vs jsonb
+https://www.dbvis.com/thetable/json-vs-jsonb-in-postgresql-a-complete-comparison/
+
+
+
+
