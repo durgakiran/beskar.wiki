@@ -15,13 +15,11 @@ Drafts are unpublished changes per writer, multiple writers can have different d
   - Wireframes
   - Database analysis
 #### Implementation phase:
-- As a user, I should be able view the history of versions published, and be able to compare them
-    - As an engineer, I should have of historical data of all the published versions of data.
-    - UI implementation
-- As a user, I should be able to restore to a specific version.
-- As a user, I should be able to see the latest version of document by default.
-- As a user, when I am editing, there should be an indication when there are unpublished changes
-  - As an engineer, I should only maintain only one document version in draft state per user, per document and draft version is not considered as actual published version.
+- As a user, I should see title of the page along with, owner and last edited information
+- As a user, When I clicked on the lasted edited date I should be redirected to version history
+- As a user, I should be able to see and navigate between different versions of the document.
+- As a user, I should be able to restore a specific version of the document.
+- As a user, My draft changes would be saved and should act as starting point while editing.
 
 
 
